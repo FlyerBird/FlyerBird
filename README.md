@@ -13,9 +13,6 @@ Built with Next.js 14, TypeScript, Tailwind CSS and Framer Motion ✨
 - **💻 Development**: React, Next.js, TypeScript, Tailwind CSS, Node.js
 - **🚀 Innovation**: AI-powered testing, MCP Development
 
-### 📊 GitHub Stats
-![Carlos's GitHub stats](https://github-readme-stats.vercel.app/api?username=FlyerBird&show_icons=true&theme=dark)
-
 ### 🔗 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/carlos-nieto00/)
 - 🌐 [Portfolio](https://portfolio-qa-carlos-nieto.vercel.app)
