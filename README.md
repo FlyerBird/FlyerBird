@@ -15,7 +15,7 @@ Built with Next.js 14, TypeScript, Tailwind CSS and Framer Motion ✨
 
 ### 🔗 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/carlos-nieto00/)
-- 🌐 [Portfolio](https://portfolio-qa-carlos-nieto.vercel.app)
+- 🌐 [Portfolio](https://carlosnieto.vercel.app/)
 
 ---
 *Passionate about creating quality software through automation and innovative testing solutions* 🎯
